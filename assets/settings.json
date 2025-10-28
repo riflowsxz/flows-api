@@ -1,0 +1,53 @@
+{
+  "name": "Flows-Api",
+  "version": "v1.0",
+  "description": "Simple and easy to use API.",
+  "bannerImage": " ",
+  "header": {
+    "status": "Online!"
+  },
+  "apiSettings": {
+    "creator": "riflowsxz",
+    "apikey": [
+      "flows-api"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Ai",
+      "image": "/api/placeholder/800/200",
+      "items": [
+         {
+          "name": "gpt-oss-20b",
+          "desc": "gpt-oss-20b",
+          "path": "/ai/gpt-oss-20b?text=",
+          "status": "ready",
+          "params": {
+            "text": "Prompt to send to gpt-oss-20b"
+          }
+        },
+        {
+          "name": "glm-4.5 air",
+          "desc": "glm-4.5 air",
+          "path": "/ai/glm-4.5-air?text=",
+          "status": "ready",
+          "params": {
+            "text": "Prompt to send to glm-4.5 air"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Api Status",
+      "image": "/api/placeholder/800/200",
+      "items": [
+        {
+          "name": "API Status",
+          "desc": "Check API service status",
+          "path": "/api/status",
+          "status": "ready"
+        }
+      ]
+    }
+  ]
+}

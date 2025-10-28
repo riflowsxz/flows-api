@@ -1,0 +1,52 @@
+:root {
+    color-scheme: light;
+}
+
+body.docs-page {
+    background-color: #f0f0f0;
+    font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'Roboto Mono', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
+
+body.docs-page .material-icons {
+    font-family: 'Material Icons' !important;
+}
+
+body.docs-page pre {
+    font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'Roboto Mono', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace !important;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.category-content,
+.endpoint-content {
+    display: none;
+}
+
+.category-content.show,
+.endpoint-content.show {
+    display: block;
+}
+
+body.error-page,
+body.error-page * {
+    color: #333;
+    font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'Roboto Mono', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
+
+body.error-page {
+    height: 100%;
+    overflow: hidden;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+body.error-page .bg-divider {
+    background-color: #333;
+}
+
+body.error-page .w-divider {
+    width: 1px;
+}
